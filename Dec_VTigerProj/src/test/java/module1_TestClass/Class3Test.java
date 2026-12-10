@@ -1,0 +1,8 @@
+package module1_TestClass;
+
+public class Class3Test {
+	public static void main(String[] args) {
+		System.out.println("class 3");
+	}
+
+}
