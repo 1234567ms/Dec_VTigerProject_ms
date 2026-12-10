@@ -4,6 +4,7 @@ public class Class3Test {
 	public static void main(String[] args) {
 		System.out.println("class 3");
 		System.out.println("class 4");
+		System.out.println("TL update");
 	}
 
 }
