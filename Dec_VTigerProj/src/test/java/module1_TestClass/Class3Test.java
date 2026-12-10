@@ -5,6 +5,7 @@ public class Class3Test {
 		System.out.println("class 3");
 		System.out.println("class 4");
 		System.out.println("TL update");
+		System.out.println("hi");
 	}
 
 }
