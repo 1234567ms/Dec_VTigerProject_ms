@@ -7,6 +7,8 @@ public class Class3Test {
 		System.out.println("TL update");
 		System.out.println("TL update2");
 		System.out.println("TL updates5");
+		System.out.println("TL updates51");
+
 	}
 
 }
