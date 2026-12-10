@@ -10,7 +10,12 @@ public class Class3Test {
 
 
 		System.out.println("TL update2");
+
 		System.out.println("TE update6");
+
+		System.out.println("TL updates52");
+		System.out.println("TL updates51");
+
 
 	}
 
