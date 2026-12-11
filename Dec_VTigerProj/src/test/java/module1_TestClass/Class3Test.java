@@ -12,6 +12,8 @@ public class Class3Test {
 		System.out.println("TL updates52");
 		System.out.println("TL updates51");
 		System.out.println("TL 11Dec update");
+		System.out.println("TE2 updated");
+		System.out.println("TE1 updated");
 
 	}
 
