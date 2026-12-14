@@ -20,6 +20,8 @@ public class BaseCLass {
 		
 		//browser value code--
 		String browser = System.getProperty("browser");
+		System.out.println("browser value is: "+browser);
+
 		if(browser==null)
 		{
 			browser=test.getParameter("browser");
@@ -39,7 +41,6 @@ public class BaseCLass {
 			driver = new FirefoxDriver();
 		}
 		
-		System.out.println("browser value is: "+browser);
 		
 		driver.get("https://www.flipkart.com/");
 		driver.manage().window().fullscreen();
