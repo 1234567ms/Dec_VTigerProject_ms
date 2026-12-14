@@ -15,8 +15,16 @@ public class Class3Test {
 		System.out.println("TE dec 12 ");
 		System.out.println("TE2 updated");
 		System.out.println("TE1 updated");
+
 		System.out.println("TE3");
 		System.out.println("TL urgent update");
+
+		System.out.println("TE ");
+		
+		for(int i =0; i<5; i++) {
+			System.out.println(i);
+		}
+
 
 	}
 
