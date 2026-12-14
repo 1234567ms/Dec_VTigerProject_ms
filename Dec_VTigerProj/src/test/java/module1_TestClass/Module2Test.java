@@ -12,6 +12,7 @@ public class Module2Test {
 	public void t5() {
 		System.out.println("test5");
 		System.out.println("Update testing");
+		System.out.println("smoke");
 	}
 	@Test(groups = "regression")
 	public void t6() {
