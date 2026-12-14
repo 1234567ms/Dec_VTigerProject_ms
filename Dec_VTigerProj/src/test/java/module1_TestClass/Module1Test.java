@@ -2,7 +2,9 @@ package module1_TestClass;
 
 import org.testng.annotations.Test;
 
-public class Module1Test {
+import BaseClass.BaseCLass;
+
+public class Module1Test extends BaseCLass {
 @Test(groups = "regression")
 public void t1() {
 	System.out.println("test1");

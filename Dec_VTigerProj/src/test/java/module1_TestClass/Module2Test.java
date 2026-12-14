@@ -3,7 +3,9 @@ package module1_TestClass;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-public class Module2Test {
+import BaseClass.BaseCLass;
+
+public class Module2Test extends BaseCLass {
 	@Test(groups = "smoke")
 	public void t4() {
 		System.out.println("test4");
