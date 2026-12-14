@@ -39,6 +39,8 @@ public class BaseCLass {
 			driver = new FirefoxDriver();
 		}
 		
+		System.out.println("browser value is: "+browser);
+		
 		driver.get("https://www.flipkart.com/");
 		driver.manage().window().fullscreen();
 	}
