@@ -2,23 +2,31 @@
 <testng-results ignored="4" total="6" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-11T15:59:48 IST" name="Suite" finished-at="2026-12-11T15:59:48 IST" duration-ms="59">
+  <suite started-at="2026-12-15T10:28:47 IST" name="Suite" finished-at="2026-12-15T10:28:47 IST" duration-ms="48">
     <groups>
       <group name="smoke">
-        <method signature="Module2Test.t4()[pri:0, instance:module1_TestClass.Module2Test@7b2bbc3]" name="t4" class="module1_TestClass.Module2Test"/>
-        <method signature="Module2Test.t5()[pri:0, instance:module1_TestClass.Module2Test@7b2bbc3]" name="t5" class="module1_TestClass.Module2Test"/>
+        <method signature="Module2Test.t4()[pri:0, instance:module1_TestClass.Module2Test@202b0582]" name="t4" class="module1_TestClass.Module2Test"/>
+        <method signature="Module2Test.t5()[pri:0, instance:module1_TestClass.Module2Test@202b0582]" name="t5" class="module1_TestClass.Module2Test"/>
       </group> <!-- smoke -->
     </groups>
-    <test started-at="2026-12-11T15:59:48 IST" name="Test" finished-at="2026-12-11T15:59:48 IST" duration-ms="59">
+    <test started-at="2026-12-15T10:28:47 IST" name="Test" finished-at="2026-12-15T10:28:47 IST" duration-ms="48">
       <class name="module1_TestClass.Module2Test">
-        <test-method signature="t4()[pri:0, instance:module1_TestClass.Module2Test@7b2bbc3]" started-at="2026-12-11T15:59:48 IST" name="t4" finished-at="2026-12-11T15:59:48 IST" duration-ms="9" status="PASS">
+        <test-method is-config="true" signature="bcConfig()[pri:0, instance:module1_TestClass.Module2Test@202b0582]" started-at="2026-12-15T10:28:47 IST" name="bcConfig" finished-at="2026-12-15T10:28:47 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bcConfig -->
+        <test-method signature="t4()[pri:0, instance:module1_TestClass.Module2Test@202b0582]" started-at="2026-12-15T10:28:47 IST" name="t4" finished-at="2026-12-15T10:28:47 IST" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- t4 -->
-        <test-method signature="t5()[pri:0, instance:module1_TestClass.Module2Test@7b2bbc3]" started-at="2026-12-11T15:59:48 IST" name="t5" finished-at="2026-12-11T15:59:48 IST" duration-ms="1" status="PASS">
+        <test-method signature="t5()[pri:0, instance:module1_TestClass.Module2Test@202b0582]" started-at="2026-12-15T10:28:47 IST" name="t5" finished-at="2026-12-15T10:28:47 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- t5 -->
+        <test-method is-config="true" signature="acConfig()[pri:0, instance:module1_TestClass.Module2Test@202b0582]" started-at="2026-12-15T10:28:47 IST" name="acConfig" finished-at="2026-12-15T10:28:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acConfig -->
       </class> <!-- module1_TestClass.Module2Test -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->

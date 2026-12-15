@@ -1,12 +1,14 @@
 package module1_TestClass;
 
+
 import org.testng.annotations.Test;
 
-import BaseClass.BaseCLass;
+import genericUtility.BaseClass2;
 
-public class Module1Test extends BaseCLass {
+public class Module1Test extends BaseClass2 {
 @Test(groups = "regression")
 public void t1() {
+	
 	System.out.println("test1");
 }
 @Test(groups = "regression")

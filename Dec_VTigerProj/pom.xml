@@ -30,6 +30,9 @@
                 <suiteXmlFiles>
                     <suiteXmlFile>${suiteXmlFile}</suiteXmlFile>
                 </suiteXmlFiles>
+                
+                <useFile>false</useFile>
+                
             </configuration>
         </plugin>
     </plugins>
